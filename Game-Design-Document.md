@@ -11,7 +11,6 @@
 ## Target Audience
 **ProjectDS's** target audience is whoever is interested in challenging action adventure games with a lot of exploration and difficult combat.
 
-
 # Gameplay Loop
 ## Short Term
 **ProjectDS's** short term gameplay loop is about fighting enemies, and exploring different worlds.
@@ -100,11 +99,19 @@ Because the player will gather more and more skills throughout the game, some ar
 
 # Player Character
 ## Statistics
+Throughout the game, the player needs to manage multiple meters/bars/etc. of the player to keep alive and stay healthy.
+
 ### Health
+Health is the most important part. Health is what keeps the player alive and away from the shadow-world. The bar for health will be depleted by incoming enemy attacks and by other things, such as poisoning, freezing, etc. (DOT). Health can be regained by resting, eating, etc.
+
 ### Stamina
+Stamina is required for things, such as sprinting, rolling and using heavier weapons. Once the bar for stamina is empty, the player cannot use these things and needs to wait for the bar to slowly fill up again.
+
 ### Food/Drinks
+To stay healthy, the player needs to look out for having enough food and drinks in his stomach. Being well-fed is the key to keeping up high stamina-values and needing less rest.
 
 ## Resting
+Resting is the best way to regain health and stamina. Additionally, resting will also decrease the amount of ghosts which appear in the shadow-world when dying. This means that being well rested does not only help while being alive, but also while being dead.
 
 # Death
 ## Shadow-World
