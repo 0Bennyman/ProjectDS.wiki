@@ -9,11 +9,18 @@
 - Allow the player to **customise** their play-style with an array of upgradeable equipment
 
 ## Target Audience
+**ProjectDS's** target audience is whoever is interested in challenging action adventure games with a lot of exploration and difficult combat.
 
 # Gameplay Loop
 ## Short Term
+**ProjectDS's** short term gameplay loop is about fighting enemies, and exploring different worlds.
+
 ## Medium Term
+**ProjectDS's** medium term gameplay loop is about finding Rune Stones to ensure the journey progression, getting new gear, and upgrading equipments and abilities.
+
 ## Long Term
+**ProjectDS's** long term gameplay loop is about optimising the character, fighting bosses,
+unlocking new areas and learning about the world itself.
 
 # Combat Mechanics
 ## Attacking
