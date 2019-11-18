@@ -1,27 +1,27 @@
-## Core Gameplay
-### What is ProjectDS?
-### Target Audience
+# Core Gameplay
+## What is ProjectDS?
+## Target Audience
 
-## Gameplay Loop
-### Short Term
-### Medium Term
-### Long Term
+# Gameplay Loop
+## Short Term
+## Medium Term
+## Long Term
 
-## Combat Mechanics
-### Attacking
-### Critical Hit
-### Weak Point Attack
+# Combat Mechanics
+## Attacking
+## Critical Hit
+## Weak Point Attack
 
-## Defending
-### Shield Block
-### Perfect Block
+# Defending
+## Shield Block
+## Perfect Block
 
-## Moving
-### Basic Movement
-### Roll
+# Moving
+## Basic Movement
+## Roll
 
-## Staggering
-### Enemy Stagger
+# Staggering
+## Enemy Stagger
 
 # Exploration
 ## Climbing
