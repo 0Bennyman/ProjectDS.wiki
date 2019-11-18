@@ -2,7 +2,7 @@
 
 ## Core Gameplay
 - What is ProjectDS?
-   - hi
+   hi
 - Target Audience
 
 ## Gameplay Loop
