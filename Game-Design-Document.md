@@ -49,6 +49,18 @@ ProjectDS is a combination of Souls-likes, Metroid-Vanias and RPGs set in a fict
 ## Jotunheim
 ## Helheim
 
+# Player Character
+## Statistics
+### Health
+### Stamina
+### Food/Drinks
+
+## Resting
+
+# Death
+## Shadow-World
+## Phantom Difficulty
+
 # Rune Stones
 ## Levelling Up
 ## Blessings
