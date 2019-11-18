@@ -1,6 +1,6 @@
 # Core Gameplay
 ## What is ProjectDS?
-hi
+ProjectDS is a combination of Souls-likes, Metroid-Vanias and RPGs set in a fictional Scandinavian universe filled with Norse mythology and folklore. It is supported by a unique art-style, which would be best described as 'PS1-like'.
 
 ## Target Audience
 
