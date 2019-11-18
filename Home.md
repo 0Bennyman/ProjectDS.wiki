@@ -1,3 +1,3 @@
 # Index
 
-[Game Design Document](Game Design Document)
+_[Game Design Document](Game Design Document)
