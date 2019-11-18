@@ -23,31 +23,66 @@
 unlocking new areas and learning about the world itself.
 
 # Combat Mechanics
+Most of the time, the player will fight all kind of enemies. It’s important that the fighting in **ProjectDS** is intuitive but challenging.
+
+To get through fights the player will have to:
+	- Learn enemy patterns
+	- Be aware of his surrounding
+	- Learn how his equipped weapons behave
+	- Use movement mechanics
+
+Combat Types are divided into different sections listed below.
+
 ## Attacking
+Using the primary attack button, the player attacks. If there is no enemy in range, the attack will be into the air, but if an enemy is in range, it will hit him. If there are more than one enemy in range, the attack will damage every enemy it hits.
+
 ## Critical Hit
+After staggering an enemy (see below), if the player manage to do an attack from the back to an enemy, this will trigger a heavy blow dealing massive amounts of damage.
+This attack is however really hard to pull off but worth the effort.
+
 ## Weak Point Attack
+Most enemies will have weak points. Hitting a weak point will do double the usual damage. This could range from being the unarmored back of an enemy to an exposed part which is only attackable at certain combat events.
 
 # Defending
 ## Shield Block
-## Perfect Block
+When equipped with a shield, the player will be able to block incoming enemy attacks. These will be absorbed by the shield and force enemies to reposition. Heavy attacks (displayed by on-screen indicators) however are not block-able and will stagger the player, should he try to block them with the shield.
 
 # Moving
 ## Basic Movement
+Using the input axis, the player will be able to move around freely in the world-space.
+
+## Sprint
+Holding the sprint button while moving, the player will engage in sprinting. This however will draw from the stamina meter.
+
 ## Roll
+Pressing the roll button, the player will perform a roll which will help to cover larger distances and most importantly to evade incoming enemy attacks. A roll will draw from the stamina meter.
 
 # Staggering
+Both the player character and the enemies can be staggered making them vulnerable.
+
+## Player Stagger
+When the player is staggered, they can’t use any control for a quick moment rendering them vulnerable to enemy attacks.
+
 ## Enemy Stagger
+When the enemy is staggered, they are paralysed for a quick moment but are also prone to critical hits from behind (see above).
 
 # Exploration
 ## Climbing
+Climbing is an essential part in **ProjectDS**. It is primarily used to elevate the player in levels and allow him to reach otherwise unreachable spots. When standing close to a ladder, the player can press the climb button and will then engage in climbing the ladder. Once on the ladder, the player can move up or down. If climbing from the bottom, moving up will eventually lead to the next elevation-level and climbing down will place the player on the ground again and vice versa.
 
 ## Puzzles
 
 ## Notes
+All around the world are things for the protagonist to find and note down in his field notes. Whenever a new type of enemy is killed, an entry for this enemy will be added into the field notes. The same applies for materials, items, resources, nature, locations, etc.
 
 ## Collectables
+There are a lot of collectables in **ProjectDS**. Some of them include:
+- Books (including a lot of contents, such as: fiction, guides, lore, etc.)
+- Cosmetics (primarily for things as outfit colours/patterns)
+- Upgrades (upgrades for weapons and armours, especially in the form of runes)
 
 ## Back-Tracking
+Because the player will gather more and more skills throughout the game, some areas will not be reachable and explorable from the beginning of the game. In order to explore everything in the world and find every collectable possible, the player will need to back-track to previously locked areas and use newly gathered skills on them.
 
 # Story
 
