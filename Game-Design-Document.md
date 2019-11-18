@@ -1,78 +1,75 @@
-# Index
-
 ## Core Gameplay
-- What is ProjectDS?
-   hi
-- Target Audience
+### What is ProjectDS?
+### Target Audience
 
 ## Gameplay Loop
-- Short Term
-- Medium Term
-- Long Term
+### Short Term
+### Medium Term
+### Long Term
 
 ## Combat Mechanics
-# Attacking
-- Critical Hit
-- Weak Point Attack
+### Attacking
+### Critical Hit
+### Weak Point Attack
 
-# Defending
-- Shield Block
-- Perfect Block
+## Defending
+### Shield Block
+### Perfect Block
 
-# Moving
-- Basic Movement
-- Roll
+## Moving
+### Basic Movement
+### Roll
 
-# Staggering
-- Enemy Stagger
+## Staggering
+### Enemy Stagger
 
-## Exploration
-# Climbing
+# Exploration
+## Climbing
 
-# Puzzles
+## Puzzles
 
-# Notes
+## Notes
 
-# Collectables
+## Collectables
 
-# Back-Tracking
+## Back-Tracking
 
-## Story
+# Story
 
-## The 9 Worlds
-# Midgard
-# Asgard
-# Vanaheim
-# Niflheim
-# Muspelheim
-# Alfheim
-# Svartalfheim
-# Jotunheim
-# Helheim
+# The 9 Worlds
+## Midgard
+## Asgard
+## Vanaheim
+## Niflheim
+## Muspelheim
+## Alfheim
+## Svartalfheim
+## Jotunheim
+## Helheim
 
-## Rune Stones
-- Levelling Up
-- Blessings
-- Saving
-- Respawn
+# Rune Stones
+## Levelling Up
+## Blessings
+## Saving
+## Respawn
 
-## Dwarven Blacksmiths
-- Weapon Upgrades
-- Enchantments
+# Dwarven Blacksmiths
+## Weapon Upgrades
+## Enchantments
 
-## Field Notes
+# Field Notes
 
-## Library
+# Library
 
-## Inventory
-# Management
+# Inventory
+## Management
 
-# Weapons
+## Weapons
 
-# Armour
+## Armour
 
-# Cosmetics
+## Cosmetics
 
-## NPCs
+# NPCs
 
-## Enemies
+# Enemies
