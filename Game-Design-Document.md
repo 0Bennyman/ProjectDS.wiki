@@ -11,6 +11,7 @@
 ## Target Audience
 **ProjectDS's** target audience is whoever is interested in challenging action adventure games with a lot of exploration and difficult combat.
 
+
 # Gameplay Loop
 ## Short Term
 **ProjectDS's** short term gameplay loop is about fighting enemies, and exploring different worlds.
