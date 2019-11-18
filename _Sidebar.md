@@ -1,2 +1,2 @@
-Index
-Index: Game Design Document
+Home
+Home: Game Design Document
