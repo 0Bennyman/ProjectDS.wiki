@@ -86,17 +86,19 @@ There are a lot of collectables in **ProjectDS**. Some of them include:
 Because the player will gather more and more skills throughout the game, some areas will not be reachable and explorable from the beginning of the game. In order to explore everything in the world and find every collectable possible, the player will need to back-track to previously locked areas and use newly gathered skills on them.
 
 # Story
+## Protagonist Background
+The protagonist is a shield-maiden. This means that she was born into a village of warriors and she was trained from a young age to fight for her rights. Once Fimbulwinter and Ragnarok started, she had to make the choice which deities to fight for and chose the Vanir.
 
-## The 9 Worlds
-### Midgard
-### Asgard
-### Vanaheim
-### Niflheim
-### Muspelheim
-### Alfheim
-### Svartalfheim
-### Jotunheim
-### Helheim
+# The 9 Worlds
+## Midgard
+## Asgard
+## Vanaheim
+## Niflheim
+## Muspelheim
+## Alfheim
+## Svartalfheim
+## Jotunheim
+## Helheim
 
 # Player Character
 ## Statistics
