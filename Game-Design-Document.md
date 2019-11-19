@@ -71,6 +71,7 @@ When the enemy is staggered, they are paralysed for a quick moment but are also 
 Climbing is an essential part in **ProjectDS**. It is primarily used to elevate the player in levels and allow him to reach otherwise unreachable spots. When standing close to a ladder, the player can press the climb button and will then engage in climbing the ladder. Once on the ladder, the player can move up or down. If climbing from the bottom, moving up will eventually lead to the next elevation-level and climbing down will place the player on the ground again and vice versa.
 
 ## Puzzles
+To get around the level and reach new paths, the player will need to solve puzzles. These are primarily based on combination and positioning, so nothing too difficult is in place here. Puzzles also gate certain secrets/collectables and are only solvable once the required tools have been acquired.
 
 ## Notes
 All around the world are things for the protagonist to find and note down in his field notes. Whenever a new type of enemy is killed, an entry for this enemy will be added into the field notes. The same applies for materials, items, resources, nature, locations, etc.
@@ -86,16 +87,16 @@ Because the player will gather more and more skills throughout the game, some ar
 
 # Story
 
-# The 9 Worlds
-## Midgard
-## Asgard
-## Vanaheim
-## Niflheim
-## Muspelheim
-## Alfheim
-## Svartalfheim
-## Jotunheim
-## Helheim
+## The 9 Worlds
+### Midgard
+### Asgard
+### Vanaheim
+### Niflheim
+### Muspelheim
+### Alfheim
+### Svartalfheim
+### Jotunheim
+### Helheim
 
 # Player Character
 ## Statistics
