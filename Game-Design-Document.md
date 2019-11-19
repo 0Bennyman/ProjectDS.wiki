@@ -146,3 +146,24 @@ Resting is the best way to regain health and stamina. Additionally, resting will
 # NPCs
 
 # Enemies
+## Aesir
+### Odin
+
+
+### Thor
+
+
+### Loki
+
+
+### Tyr
+
+
+### Heimdall
+
+
+## Vanir
+### Freya
+
+
+### Freyr
