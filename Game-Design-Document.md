@@ -117,8 +117,13 @@ To stay healthy, the player needs to look out for having enough food and drinks 
 Resting is the best way to regain health and stamina. Additionally, resting will also decrease the amount of ghosts which appear in the shadow-world when dying. This means that being well rested does not only help while being alive, but also while being dead.
 
 # Death
+When the player dies, they will enter the shadow-world. This is the world in which phantoms live. Depending on if the player took care of himself or not, the difficulty of the phantoms will change.
+
 ## Shadow-World
+The shadow world is a desolate place filled with harsh terrain and piercing terrain - nothing a living being would feel comfortable in. However this is the home to hundreds of phantoms which will attack any outsider without asking.
+
 ## Phantom Difficulty
+Depending on if the player took care of himself or not, the difficulty and amount of the phantoms will change. Factors that play into this are: previous amount of deaths, eating and drinking enough. If these things are good, the fights will not be as hard, but if the player did not take care of himself and did bad things in life, the phantoms will be more in number and will also be more challenging to fight.
 
 # Rune Stones
 Throughout the game, the player will find many rune stones. These can be interacted with. Interacting with it for the first time will trigger a different event than when triggering it every single time after that.
