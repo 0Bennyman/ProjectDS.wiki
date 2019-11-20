@@ -121,10 +121,19 @@ Resting is the best way to regain health and stamina. Additionally, resting will
 ## Phantom Difficulty
 
 # Rune Stones
+Throughout the game, the player will find many rune stones. These can be interacted with. Interacting with it for the first time will trigger a different event than when triggering it every single time after that.
+ 
 ## Levelling Up
+Triggering a rune stone allows the player to level up. This basically increases base-stats, such as health or stamina and also allows for gaining skill points which can be spent on blessings. This effect will only trigger when interacting with a rune stone for the first time.
+
 ## Blessings
+Should the player have enough skill points, he can select the blessings menu. This acts similar to a skills menu in which skill points can be used to unlock specific skills (or in this case - blessings).
+
 ## Saving
+When the player interacts with a rune stone, the game will save. This does not only allow for re-loading checkpoints in the playthrough, but also for the following two: loading in when re-launching the game and respawning when dying.
+
 ## Respawn
+When dead, the player can fight their way back from the shadow-world in order to respawn at the current location of death. However when being killed in the shadow-world, the player will spawn at the last checkpoint (or in this case rune stone).
 
 # Dwarven Blacksmiths
 ## Weapon Upgrades
