@@ -141,8 +141,13 @@ When the player interacts with a rune stone, the game will save. This does not o
 When dead, the player can fight their way back from the shadow-world in order to respawn at the current location of death. However when being killed in the shadow-world, the player will spawn at the last checkpoint (or in this case rune stone).
 
 # Dwarven Blacksmiths
+Throughout all the 9 realms, dwarves (or svartalfar) are known for their skill and craftsmanship when it comes to smithing weapons and armour. This is why everyone, should they be longing for high-quality tools, comes to them.
+
 ## Weapon Upgrades
+When entering their shop, the player can upgrade their weapons. Upgrading does not only boost their base-stats, but also unlocks more sockets for possible enchantments.
+
 ## Enchantments
+Enchantments are great for everyone who wants to give their weapon a little more of a kick. Enchantments will be inserted into a weapons sockets and will change the behaviour drastically. This ranges from things such as an instant revive when dying, over more damage but less speed, to a burning enchantment which will cause burning damage.
 
 # Field Notes
 
